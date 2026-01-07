@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Comanda — 🍕 Lanches</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="top">🍕 Lanches</header>
+<div class="form">
+  <input id="pid" placeholder="ID do Pedido" />
+  <input id="guest" placeholder="Nome do Hóspede" />
+  <input id="apt" placeholder="Apartamento" />
+  <textarea id="items" placeholder="Itens do pedido"></textarea>
+  <button onclick="sendOrder('lanches')">Lançar</button>
+  <button class="sec" onclick="back()">Voltar</button>
+</div>
+<div class="list">
+  <h3>Pedidos</h3>
+  <ul id="orders"></ul>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
